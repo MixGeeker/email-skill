@@ -1,0 +1,4 @@
+interface:
+  display_name: "SMTP 邮件助手"
+  short_description: "安全配置 SMTP/IMAP、管理模板并可靠发送电子邮件"
+  default_prompt: "Use $smtp-mailer to configure a mailbox and send an email from a reusable template."

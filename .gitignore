@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+
+.env
+.env.*
+credentials/
+*.dpapi
+config.json
+state/
+
+.DS_Store
+Thumbs.db

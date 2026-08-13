@@ -1,0 +1,12 @@
+你好，{{recipient_name}}：
+
+{{intro}}
+
+活动：{{event_name}}
+时间：{{event_date}}
+地点：{{event_location}}
+
+{{contact}}
+
+期待你的到来。
+{{sender_name}}
